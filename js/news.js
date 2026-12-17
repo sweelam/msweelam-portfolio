@@ -15,6 +15,8 @@ function renderNews(entries, container) {
     }
 
     const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+    // Compact mode (homepage teaser): fold feature lists behind a disclosure.
+    const compact = container.hasAttribute('data-compact');
 
     container.innerHTML = entries.map((entry, i) => {
         const linkHtml = entry.link
@@ -32,10 +34,19 @@ function renderNews(entries, container) {
                    data-light="${NEWS_BASE}${img.light}" data-dark="${NEWS_BASE}${img.dark}">`
             : '';
 
-        const featuresHtml = entry.features
+        const featureList = entry.features
             ? `<ul class="news-features">${entry.features.map(f =>
                 `<li><strong>${f.title}</strong> — ${f.text}</li>`).join('')}</ul>`
             : '';
+        const featuresHtml = featureList && compact
+            ? `<details class="news-more">
+                   <summary>
+                       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                       Key features <span class="news-more__count">${entry.features.length}</span>
+                   </summary>
+                   ${featureList}
+               </details>`
+            : featureList;
 
         return `
         <article class="news-entry spotlight">

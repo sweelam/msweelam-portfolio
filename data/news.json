@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-10-14",
-    "title": "Introducing Kafdugres - A Durable Workflow Engine",
+    "title": "Introducing Kafdugres — A Durable Workflow Engine",
     "image": {
       "light": "img/kafdugres-light.jpeg",
       "dark": "img/kafdugres-dark.jpeg",
@@ -21,9 +21,23 @@
   },
   {
     "date": "2026-06-07",
-    "title": "Introducing FVP - Offline Format Viewer & Parser",
-    "body": "I'm excited to announce FVP, an offline \"Local-First\" toolkit for every data format. It allows you to format, validate, compare, and inspect common developer formats locally in your browser. Whether you need to visualize logs, validate Docker Compose files, decode JWTs, or format JSON/YAML, FVP has you covered with a privacy-first approach.",
-    "link": "https://fvp-web.msweelam.dev/",
-    "linkText": "Check out FVP"
+    "title": "Introducing Hushbench — A Private, Offline Data Workbench",
+    "image": {
+      "light": "img/hushbench.jpeg",
+      "dark": "img/hushbench.jpeg",
+      "alt": "Hushbench — private, offline data workbench"
+    },
+    "body": "I'm excited to announce Hushbench (formerly FVP), a private, offline data workbench. Format, validate, compare, and convert your data; work with spreadsheets, SQL, dashboards, diagrams, and logs; and scan files for personal data and leaked secrets, all on your own machine.\nNothing is uploaded, no account is needed, and it works fully offline: in the browser, from a file or USB stick, or as a desktop app for macOS, Windows, and Linux.",
+    "features": [
+      { "title": "Structured data", "text": "format, query, diff, and validate JSON, YAML, and XML, and convert between them live." },
+      { "title": "Encode & decode", "text": "Base64, JWT, and Protobuf, plus transform pipelines that chain encode, hash, and encrypt steps." },
+      { "title": "Docs & sheets", "text": "Markdown, Mermaid, an Excel-style spreadsheet for CSV and XLSX, an infinite-canvas whiteboard, and a sandboxed web preview." },
+      { "title": "Database Studio", "text": "query SQL and NoSQL databases in an in-app sandbox or against your own servers, and design schemas as DDL or ER diagrams." },
+      { "title": "Logs & dashboards", "text": "rebuild traces from raw logs and build linked charts over your local files." },
+      { "title": "Architecture & infra", "text": "architecture-as-code diagrams, Docker Compose validation and conversion to Helm, and Helm template rendering." },
+      { "title": "PII & secrets", "text": "find personal data and leaked keys with on-device AI." }
+    ],
+    "link": "https://hushbench.msweelam.dev/",
+    "linkText": "Try Hushbench"
   }
 ]

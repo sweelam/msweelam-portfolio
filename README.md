@@ -39,6 +39,8 @@ Open `data/news.json` and prepend a new object to the array:
 ```
 
 - `link` and `linkText` are optional — omit them (or set to `null`) if there's no external link.
+- `image` is optional: `{ "light": "img/x.jpeg", "dark": "img/x-dark.jpeg", "alt": "…" }` (use the same path for both if there's one variant).
+- `features` is optional: `[{ "title": "…", "text": "…" }]`. On the homepage it folds into a "Key features" toggle; `/news/` shows it in full.
 - Entries are automatically sorted newest-first on the `/news/` page.
 - No build step needed — just save the file and push.
 

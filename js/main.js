@@ -118,6 +118,7 @@ const COMMANDS = [
     { group: 'Actions',  label: 'Send an email',          icon: 'mail', run: () => { location.href = `mailto:${EMAIL}`; } },
     { group: 'Links',    label: 'Blog',                   icon: 'ext', hint: 'blog.msweelam.dev', run: () => openUrl('https://blog.msweelam.dev') },
     { group: 'Links',    label: 'Get the book on Leanpub', icon: 'ext', run: () => openUrl('https://leanpub.com/thehighwaypathtoscalablesystems') },
+    { group: 'Links',    label: 'Hushbench',              icon: 'ext', hint: 'hushbench.msweelam.dev', run: () => openUrl('https://hushbench.msweelam.dev/') },
     { group: 'Links',    label: 'GitHub',                 icon: 'ext', run: () => openUrl('https://github.com/sweelam') },
     { group: 'Links',    label: 'LinkedIn',               icon: 'ext', run: () => openUrl('https://www.linkedin.com/in/mohamedsweelam') },
     { group: 'Links',    label: 'YouTube channel',        icon: 'ext', run: () => openUrl('https://www.youtube.com/@ArabSoftwareArchTalks') },

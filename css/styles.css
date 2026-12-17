@@ -1823,6 +1823,37 @@ a.status-pill:hover { border-color: var(--border-hover); }
 .news-features li::marker { color: var(--primary); }
 .news-features strong { color: var(--text); font-weight: 600; }
 
+/* Collapsible feature list (homepage teaser) */
+.news-more { margin-top: 0.9rem; }
+
+.news-more summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.875rem;
+    font-weight: 550;
+    color: var(--text);
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+}
+
+.news-more summary::-webkit-details-marker { display: none; }
+.news-more summary svg { color: var(--text-muted); transition: transform var(--ease); }
+.news-more[open] summary svg { transform: rotate(90deg); }
+.news-more summary:hover svg { color: var(--primary); }
+
+.news-more__count {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    padding: 0.08rem 0.42rem;
+    border-radius: 999px;
+    background: rgba(124, 108, 247, 0.12);
+    color: var(--primary);
+}
+
+.news-more .news-features { margin-top: 0.7rem; }
+
 .news-entry-link {
     display: inline-flex;
     align-items: center;
